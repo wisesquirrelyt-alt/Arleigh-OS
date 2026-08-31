@@ -1,0 +1,6 @@
+{
+  "name": "ARLEIGH OS",
+  "description": "Personal student-focused operating system for organizing daily life, school, goals, projects, money, journaling, notes, and conversations with Squirrel.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

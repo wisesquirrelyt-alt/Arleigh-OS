@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Subtle Warm Background -->
+    <rect id="bg" width="512" height="512" rx="112" fill="#FAF9F6"/>
+  </defs>
+  
+  <rect width="512" height="512" rx="112" fill="#FAF9F6"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#630D16" stroke-width="4" stroke-opacity="0.15"/>
+
+  <!-- Official Squirrel Mascot (Maroon Line Art from User Identity) -->
+  <g fill="none" stroke="#630D16" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="translate(18, 12)">
+    <!-- Branch / Perch -->
+    <path d="M 140 375 L 340 345 M 240 360 L 370 338 M 270 355 L 290 380" stroke-width="12" />
+
+    <!-- Squirrel Body & Sitting Foot -->
+    <path d="M 230 352 C 220 365 240 375 270 368 C 290 362 285 345 270 340 C 240 335 220 300 230 265 C 245 230 280 230 305 255" />
+    
+    <!-- Chest and Front Underbelly -->
+    <path d="M 270 248 C 280 270 290 310 270 340" />
+
+    <!-- Paws holding the Acorn -->
+    <path d="M 275 255 C 295 245 320 250 345 245" />
+    <path d="M 285 270 C 310 265 330 270 345 260" />
+
+    <!-- Acorn / Nut -->
+    <!-- Acorn Cap -->
+    <path d="M 335 242 C 345 235 365 238 372 248 L 340 265 Z" fill="#630D16" fill-opacity="0.2"/>
+    <path d="M 355 235 L 362 225" stroke-width="10" /> <!-- Stem -->
+    <!-- Acorn Nut Body -->
+    <path d="M 342 260 C 348 278 360 285 368 280 C 375 275 375 258 370 248" />
+
+    <!-- Head, Snout, and Chin -->
+    <path d="M 295 225 C 290 205 295 160 330 145 C 345 140 365 148 375 165 C 385 180 380 205 355 225 C 335 238 310 240 295 225 Z" />
+    
+    <!-- Cute Ears -->
+    <path d="M 302 152 C 298 128 312 120 322 135 C 326 142 328 150 328 152" />
+    <path d="M 325 148 C 328 132 342 128 348 140 C 350 145 350 152 348 158" />
+
+    <!-- Eye (Filled Dark with friendly expression) -->
+    <circle cx="342" cy="182" r="8" fill="#630D16" stroke="none" />
+    <circle cx="340" cy="180" r="2.5" fill="#FAF9F6" stroke="none" />
+
+    <!-- Nose and Whiskers -->
+    <path d="M 374 195 L 377 197" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 350 205 Q 365 212 375 208" stroke-width="8" /> <!-- Smile -->
+    <path d="M 320 202 L 350 198" stroke-width="6" /> <!-- Whisker 1 -->
+    <path d="M 325 212 L 352 208" stroke-width="6" /> <!-- Whisker 2 -->
+
+    <!-- Bushy Squirrel Tail -->
+    <path d="M 215 330 C 180 320 135 270 140 200 C 145 130 205 95 245 125 C 235 140 220 150 210 170 C 230 160 250 165 255 180 C 240 190 225 200 215 225 C 235 215 255 225 258 245 C 245 255 235 270 230 300 C 228 315 225 325 215 330" />
+    <!-- Tail inner fluff detail -->
+    <path d="M 175 180 C 165 220 180 270 210 295" stroke-width="10" stroke-opacity="0.4" />
+  </g>
+</svg>
